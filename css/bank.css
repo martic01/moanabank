@@ -2,6 +2,7 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+     -webkit-tap-highlight-color: transparent;
 }
 
 body {
@@ -310,7 +311,9 @@ form button:hover {
     background: rgba(5, 5, 5, 0.651);
     padding: 10px 50px 5px;
     height: 100vh;
-
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
 }
 
 .header {
@@ -1011,4 +1014,209 @@ form button:hover {
 }
 .warning{
     color: rgb(217, 247, 51);
+}
+.hd{
+    display: block;
+}
+
+/* ================================
+   RESPONSIVE STYLES
+   ================================ */
+
+/* Large tablets and small desktops */
+@media (max-width: 1200px) {
+    .app {
+        padding: 10px 25px 10px;
+    }
+
+    .ban {
+        width: 40%;
+    }
+
+    .history {
+        width: 32vw;
+    }
+}
+
+/* Tablets / small laptops */
+@media (max-width: 992px) {
+    .app {
+        padding: 10px 20px;
+    }
+
+    .other-services {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .ban {
+        width: 50%;
+    }
+
+    .history {
+        width: 40vw;
+        right: 2%;
+        top: 20vh;
+    }
+
+    .cashflow {
+        width: 40%;
+        left: 30%;
+        right: 30%;
+    }
+}
+
+/* Portrait tablets and most phones */
+@media (max-width: 768px) {
+    body {
+        /* align-items: flex-start; */
+        height: auto;
+        min-height: 100vh;
+        padding: 10px 0;
+    }
+
+    .account-inner {
+        width: 90vw;
+        max-width: 420px;
+        margin: 20px auto;
+    }
+
+    .app {
+        padding: 10px 12px 16px;
+        height: auto;
+        min-height: 100vh;
+    }
+
+    .header {
+        align-items: flex-start;
+    }
+
+    .wallet-card {
+        margin-top: 12px;
+    }
+
+    .ban {
+        width: 100%;
+    }
+
+    .ban input {
+        font-size: 5vw;
+        height: 9vmin;
+    }
+
+    .ban .eye {
+        margin-left: 0;
+    }
+
+    .other-services {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .wallet-actions {
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    .wallet-actions div {
+        flex: 1 1 45%;
+        justify-content: center;
+    }
+
+    .footer-actions {
+        flex-direction: column;
+        align-items: flex-start;
+        width: 100%;
+        margin-top: 30px;
+    }
+
+    .footer-actions div {
+        font-size: 24px;
+    }
+
+    /* History panel becomes centered overlay */
+    .history {
+        position: fixed;
+        width: 90vw;
+        left: 50%;
+        transform: translateX(-50%);
+        right: auto;
+        top: 15vh;
+        height: 60vh;
+    }
+
+    /* Cashflow (transfer/withdraw) modal becomes full‑width overlay */
+    .cashflow {
+        position: fixed;
+        width: 90vw;
+        left: 50%;
+        right: auto;
+        transform: translateX(-50%);
+        top: 10vh;
+        height: auto;
+        max-height: 80vh;
+        overflow-y: auto;
+        border-radius: 12px;
+    }
+
+    .myprofile {
+        max-width: 100%;
+    }
+    .wallet-actions{
+        flex-wrap: nowrap;
+    }
+}
+
+/* Small phones */
+@media (max-width: 480px) {
+    #typing-text {
+        font-size: 13px;
+    }
+
+    .erroricon {
+        font-size: 8vmin;
+    }
+
+    .errormes {
+        font-size: 3.4vmin;
+    }
+
+    .tab-btn {
+        padding: 10px 6px;
+        font-size: 14px;
+    }
+
+    .input-group input {
+        font-size: 14px;
+    }
+
+    .wallet-card {
+        padding: 12px;
+    }
+
+    .other-services {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    .service {
+        padding: 8px 6px;
+        font-size: 12px;
+    }
+
+    .service i {
+        font-size: 20px;
+    }
+
+    .cont {
+        width: 100%;
+    }
+
+    .text {
+        font-size: 6vmin;
+    }
+    .hd{
+        display: none !important;
+    }
+    .wallet-actions{
+        flex-wrap: nowrap;
+    }
 }

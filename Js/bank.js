@@ -21,7 +21,7 @@ Bank.prototype.findAccount = function (id) {
     return false;
 }
 
-function Account(username, emailaddress, dateofbirth, nin, password, balance, accountnumber, bvn) {
+function Account(username, emailaddress, dateofbirth, nin, password, balance, accountnumber) {
     this.userName = username;
     this.emailAddress = emailaddress;
     this.dateOfBirth = dateofbirth;
@@ -46,6 +46,8 @@ function generateMixedId(length = 10) {
 function generateAccountNumber() {
     return Math.floor(1000000000 + Math.random() * 9000000000)
 }
+
+
 function bvnNumber() {
     return Math.floor(1000000000 + Math.random() * 9000000000)
 }
