@@ -2,7 +2,7 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-     -webkit-tap-highlight-color: transparent;
+    -webkit-tap-highlight-color: transparent;
 }
 
 body {
@@ -335,7 +335,7 @@ form button:hover {
 }
 
 .wallet-card {
-    background: linear-gradient(135deg, #4e00c2, #7d2ae8);
+    background: linear-gradient(135deg, #a14f7f, #5c1924);
     color: white;
     border-radius: 15px;
     padding: 10px;
@@ -386,7 +386,7 @@ form button:hover {
 
 .service i {
     font-size: 24px;
-    color: #6c63ff;
+    color: #e25b6d;
 }
 
 .service:hover {
@@ -429,7 +429,7 @@ form button:hover {
 }
 
 .green {
-     font-weight: bold;
+    font-weight: bold;
     color: #2ecc71;
 }
 
@@ -440,7 +440,7 @@ form button:hover {
 
 .see-more-btn {
     padding: 10px 20px;
-    background-color: #4a4aff;
+    background-color: #ff4a80;
     color: white;
     border: none;
     border-radius: 8px;
@@ -451,7 +451,7 @@ form button:hover {
 }
 
 .see-more-btn:hover {
-    background-color: #3838e0;
+    background-color: #e03886;
     transform: translateY(-2px);
 }
 
@@ -541,7 +541,7 @@ form button:hover {
 }
 
 .footer-actions i:hover {
-    color: #6c63ff;
+    color: #ff6385;
     transform: scale(1.2);
 }
 
@@ -549,16 +549,17 @@ form button:hover {
     font-size: medium;
 }
 
-.opt {
-    font-size: xx-large;
-    font-weight: 800;
-}
 
 .opts {
     position: relative;
     height: 56px;
     width: 180px;
-    text-align: right;
+    text-align: center;
+    align-content: center;
+}
+
+.opts i {
+    font-size: xx-large;
 }
 
 .log {
@@ -591,7 +592,7 @@ form button:hover {
 }
 
 .profile {
-    background: #5b1ab3;
+    background: #b31a48;
     padding: 5px;
     color: white;
 
@@ -605,7 +606,7 @@ form button:hover {
     display: flex;
     flex-direction: column;
     gap: 5px;
-    background: #5b1ab3;
+    background: #b31a48;
     padding: 10px;
     border-radius: 16px;
     box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
@@ -616,7 +617,7 @@ form button:hover {
 }
 
 .type {
-    color: #7d2ae8;
+    color: #e82a4a;
     text-align: center;
     font-size: x-large;
     font-weight: 700;
@@ -646,7 +647,7 @@ form button:hover {
 .btn {
     transition: .3s;
     margin-top: 20px;
-    background-color: #4d4bd6;
+    background-color: #d64b6e;
     color: rgb(68, 66, 66);
     border: none;
     border-radius: 10px;
@@ -674,7 +675,7 @@ form button:hover {
 }
 
 .casf .cancel:hover {
-    color: #4d4bd6;
+    color: #d64b79;
 }
 
 .cont2 {
@@ -740,14 +741,14 @@ form button:hover {
     margin-top: 8px;
     align-self: flex-end;
     padding: 6px 10px;
-    background: #7d2ae8;
+    background: #e82a73;
     color: white;
     border-radius: 6px;
     cursor: pointer;
 }
 
 .edit-icon:hover {
-    background: #5b1ab3;
+    background: #b31a5a;
 }
 
 .done-icon {
@@ -919,7 +920,7 @@ form button:hover {
     position: absolute;
     font-size: 48px;
     font-weight: 700;
-    background: linear-gradient(135deg, #07379e 0%, #3cf1b5 100%);
+    background: linear-gradient(135deg, #9e074d 0%, #3cf1b5 100%);
     -webkit-background-clip: text;
     background-clip: text;
     color: transparent;
@@ -939,7 +940,7 @@ form button:hover {
     position: absolute;
     width: 200%;
     height: 200%;
-    background: radial-gradient(circle, rgba(37, 100, 235, 0.295) 0%, rgba(16, 185, 129, 0.226) 70%);
+    background: radial-gradient(circle, rgba(235, 37, 119, 0.295) 0%, rgba(16, 185, 129, 0.226) 70%);
     animation: wave 4s linear infinite;
     border-radius: 40%;
 }
@@ -988,7 +989,7 @@ form button:hover {
     position: relative;
     height: 4vmin;
     font-size: 4vmin;
-    background: linear-gradient(135deg, #4e00c2, #7d2ae8);
+    background: linear-gradient(135deg, #c2003a, #e82a63);
     border: none;
     outline: none;
     color: white;
@@ -999,23 +1000,26 @@ form button:hover {
 .ban .eye {
     margin-left: -12%;
     margin-top: 3%;
-    
+
 
 }
 
 .ban .eyelid {
-    background: linear-gradient(135deg, #4e00c2, #7d2ae8);
+    background: linear-gradient(135deg, #c2003a, #e82a63);
 }
-.currency{
-     margin-top: 10px;
+
+.currency {
+    margin-top: 10px;
     font-size: xx-large;
     font-weight: 900;
-    color: #0c085e;
+    color: #5e0837;
 }
-.warning{
+
+.warning {
     color: rgb(217, 247, 51);
 }
-.hd{
+
+.hd {
     display: block;
 }
 
@@ -1160,7 +1164,8 @@ form button:hover {
     .myprofile {
         max-width: 100%;
     }
-    .wallet-actions{
+
+    .wallet-actions {
         flex-wrap: nowrap;
     }
 }
@@ -1213,10 +1218,12 @@ form button:hover {
     .text {
         font-size: 6vmin;
     }
-    .hd{
+
+    .hd {
         display: none !important;
     }
-    .wallet-actions{
+
+    .wallet-actions {
         flex-wrap: nowrap;
     }
 }
